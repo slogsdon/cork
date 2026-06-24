@@ -4,11 +4,11 @@
     "start": "webpack-dev-server"
   },
   "dependencies": {
-    "@babel/core": "^7.12.10",
+    "@babel/core": "^7.29.6",
     "fable-compiler": "^2.13.0",
     "fable-loader": "^2.1.9",
-    "mocha": "^8.2.1",
-    "webpack": "^5.15.0",
+    "mocha": "^11.7.6",
+    "webpack": "^5.107.2",
     "webpack-cli": "^4.3.1"
   }
 }
